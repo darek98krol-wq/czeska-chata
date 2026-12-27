@@ -22,16 +22,35 @@
         }
         .zdjęcia img {
             width: 300px;
-            
+            height: 300px;
+            object-fit: cover;  
     }
     .sekcja {
         display: flex;
         gap: 30px;
+        background-color:tan;
+        padding: 20px;
+    }
+    .gora img {
+        width: 80px;
+    }
+    .gora {
+        background-color: #be8a62;
     }
     </style>
 </head>
 
 <body>
+    <div class="gora">
+        <img src="zdj.2.avif" alt="zdjęcie1">
+        <div class="Linki">
+            <a href="#">O nas</a>
+            <a href="#">Galeria</a>
+            <a href="#">Oferta</a>
+            <a href="#">Kontakt</a>
+            <a href="#">Rrezerwacja</a>
+        </div>
+    </div>
     <h1> Czeska Chata</h1>
     <p>Bar i restauracja we Wrocławiu</p>
     <div class="sekcja">
