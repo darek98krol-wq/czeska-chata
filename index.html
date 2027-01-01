@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -65,6 +65,24 @@
     .Linki .Rezerwacja {
         background-color: black;
     }
+    .Galeria img {
+        width: 300px;
+        height: 300px;
+        object-fit: cover;
+        margin: 20px;
+    }
+    .Galeria {
+        text-align: center;
+        background-color: tan;
+        padding: 20px;
+        margin-top: 60px;
+    }
+    h2 {
+        color: brown;
+    }
+    html {
+        scroll-behavior: smooth;
+    }
     </style>
 </head>
 
@@ -73,7 +91,7 @@
         <div class="Linki">
 
             <a href="#onas">O nas</a>
-            <a href="#">Galeria</a>
+            <a href="#Galeria">Galeria</a>
 
     </div>
         <img src="zdj.2.avif" alt="zdjęcie1">
@@ -112,5 +130,11 @@
 </div>
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2504.23576122164!2d16.924821876799864!3d51.12255917172847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470fc028cc3eba51%3A0xea71cda53541712a!2sCzeska%20Chata!5e0!3m2!1sen!2spl!4v1798660631333!5m2!1sen!2spl" width="450" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
+    <div class="Galeria" id="Galeria">
+        <h2>Galeria</h2>
+        <img src="zdj.1.jpg" alt="Piwo">
+        <img src="zdj.3.avif" alt="Czeska Chata">
+        <img src="zdj.4.avif" alt="Mecz">
+    </div>
 </body>
 </html>
